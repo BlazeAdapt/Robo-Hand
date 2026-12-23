@@ -49,7 +49,7 @@ Each finger runs on a single servo. A four-bar linkage inside it bends the joint
 | Servo motors | 5 |
 | Webcam | 1 |
 | External 5V supply for the servos | 1 |
-| 3D-printed parts | see [`cad files`](cad_files) |
+| 3D-printed parts | see [`cad files`](cad%20files) |
 | Connecting wires | a handful |
 
 ### Wiring
